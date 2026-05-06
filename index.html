@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wanderlust Travel — Curated Journeys Worldwide</title>
+  <meta name="description" content="Wanderlust Travel crafts bespoke journeys to the world's most extraordinary destinations. Explore luxury tours, cultural escapes, and adventure packages."/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/home.css"/>
+</head>
+<body>
+
+<!-- ── Navigation ── -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-main">WANDERLUST</span>
+      <span class="logo-sub">Travel &amp; Experiences</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="packages.html">Packages</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Book Now</a>
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ── Mobile Menu ── -->
+<div class="mobile-menu">
+  <span class="mobile-close">&times;</span>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="destinations.html">Destinations</a>
+  <a href="packages.html">Packages</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- ── Hero ── -->
+<section class="hero">
+  <div class="hero-slides">
+    <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1600&q=80')"></div>
+    <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1600&q=80')"></div>
+    <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1600&q=80')"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="section-label" style="color:var(--gold-lt)">Est. 2009 · Premium Travel</p>
+    <h1>The World Is <em>Waiting</em><br>For You.</h1>
+    <p class="hero-sub">Handcrafted journeys to over 60 destinations. Every trip<br>begins with a story worth telling.</p>
+    <div class="hero-actions">
+      <a href="destinations.html" class="btn btn-primary"><span>Explore Destinations</span> <span>→</span></a>
+      <a href="packages.html" class="btn btn-light"><span>View Packages</span></a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><span class="stat-n">12K+</span><span class="stat-l">Happy Travellers</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><span class="stat-n">60+</span><span class="stat-l">Destinations</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><span class="stat-n">15</span><span class="stat-l">Years Experience</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><span class="stat-n">4.9★</span><span class="stat-l">Average Rating</span></div>
+  </div>
+  <div class="slide-dots">
+    <button class="dot active" data-idx="0"></button>
+    <button class="dot" data-idx="1"></button>
+    <button class="dot" data-idx="2"></button>
+  </div>
+</section>
+
+<!-- ── Search Bar ── -->
+<section class="search-bar-section">
+  <div class="container">
+    <div class="search-card">
+      <div class="search-field">
+        <label>Where to?</label>
+        <select id="dest-select">
+          <option value="">All Destinations</option>
+          <option>Bali, Indonesia</option>
+          <option>Santorini, Greece</option>
+          <option>Swiss Alps</option>
+          <option>Kyoto, Japan</option>
+          <option>Machu Picchu, Peru</option>
+          <option>Safari, Kenya</option>
+        </select>
+      </div>
+      <div class="search-field">
+        <label>Travel Date</label>
+        <input type="date" id="travel-date"/>
+      </div>
+      <div class="search-field">
+        <label>Travellers</label>
+        <select>
+          <option>2 Adults</option>
+          <option>1 Adult</option>
+          <option>2 Adults, 1 Child</option>
+          <option>2 Adults, 2 Children</option>
+          <option>Group (6+)</option>
+        </select>
+      </div>
+      <a href="destinations.html" class="btn btn-primary search-btn"><span>Search</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ── Why Us ── -->
+<section class="why-us section-gap fade-up">
+  <div class="container">
+    <div class="why-intro">
+      <p class="section-label">Why Wanderlust</p>
+      <h2 class="section-title">Travel Crafted with<br><em>Care &amp; Expertise</em></h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card fade-up">
+        <div class="why-icon">✦</div>
+        <h3>Bespoke Itineraries</h3>
+        <p>Every journey is tailored to your pace, interests, and travel style. No two trips are ever the same.</p>
+      </div>
+      <div class="why-card fade-up">
+        <div class="why-icon">◎</div>
+        <h3>Expert Local Guides</h3>
+        <p>Our handpicked guides bring destinations to life with insider knowledge you won't find in any guidebook.</p>
+      </div>
+      <div class="why-card fade-up">
+        <div class="why-icon">⬡</div>
+        <h3>Seamless Planning</h3>
+        <p>From visas to accommodations, we handle every detail so you can focus entirely on the experience.</p>
+      </div>
+      <div class="why-card fade-up">
+        <div class="why-icon">◈</div>
+        <h3>24/7 Support</h3>
+        <p>Our travel concierge team is always available, wherever you are in the world, whenever you need us.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Featured Destinations ── -->
+<section class="featured-dest section-gap">
+  <div class="container">
+    <div class="section-header fade-up">
+      <p class="section-label">Handpicked for You</p>
+      <h2 class="section-title">Featured <em>Destinations</em></h2>
+      <a href="destinations.html" class="view-all">View All →</a>
+    </div>
+    <div class="dest-grid">
+      <div class="dest-card large fade-up">
+        <div class="dest-img" style="background-image:url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&q=80')"></div>
+        <div class="dest-info">
+          <p class="dest-region">Southeast Asia</p>
+          <h3>Bali, Indonesia</h3>
+          <p class="dest-desc">Temples, terraced rice fields, and sunsets that defy description.</p>
+          <a href="destinations.html" class="dest-link">Explore <span>→</span></a>
+        </div>
+      </div>
+      <div class="dest-card fade-up">
+        <div class="dest-img" style="background-image:url('https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=600&q=80')"></div>
+        <div class="dest-info">
+          <p class="dest-region">Europe</p>
+          <h3>Santorini, Greece</h3>
+          <a href="destinations.html" class="dest-link">Explore →</a>
+        </div>
+      </div>
+      <div class="dest-card fade-up">
+        <div class="dest-img" style="background-image:url('https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=600&q=80')"></div>
+        <div class="dest-info">
+          <p class="dest-region">East Asia</p>
+          <h3>Kyoto, Japan</h3>
+          <a href="destinations.html" class="dest-link">Explore →</a>
+        </div>
+      </div>
+      <div class="dest-card fade-up">
+        <div class="dest-img" style="background-image:url('https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=600&q=80')"></div>
+        <div class="dest-info">
+          <p class="dest-region">Africa</p>
+          <h3>Safari, Kenya</h3>
+          <a href="destinations.html" class="dest-link">Explore →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Popular Packages ── -->
+<section class="popular-packages section-gap" style="background:var(--ink)">
+  <div class="container">
+    <div class="section-header fade-up" style="color:var(--cream)">
+      <p class="section-label">Best Sellers</p>
+      <h2 class="section-title" style="color:var(--cream)">Our Most Loved <em>Packages</em></h2>
+      <a href="packages.html" class="view-all" style="color:var(--gold)">View All →</a>
+    </div>
+    <div class="pkg-grid">
+      <div class="pkg-card fade-up">
+        <div class="pkg-img" style="background-image:url('https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=600&q=80')">
+          <span class="pkg-badge">Best Value</span>
+        </div>
+        <div class="pkg-body">
+          <p class="pkg-region">Southeast Asia · 10 Days</p>
+          <h3>Bali Serenity Escape</h3>
+          <p>Rice terraces, volcano hikes, Ubud culture and private villa stays.</p>
+          <div class="pkg-footer">
+            <div class="pkg-price"><span>from</span> ₹85,000 <small>/person</small></div>
+            <a href="packages.html" class="btn btn-outline"><span>Book Now</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="pkg-card fade-up">
+        <div class="pkg-img" style="background-image:url('https://images.unsplash.com/photo-1491555103944-7c647fd857e6?w=600&q=80')">
+          <span class="pkg-badge badge-gold">Premium</span>
+        </div>
+        <div class="pkg-body">
+          <p class="pkg-region">Europe · 12 Days</p>
+          <h3>Greek Island Odyssey</h3>
+          <p>Athens, Mykonos, Santorini — sun-soaked islands and ancient wonders.</p>
+          <div class="pkg-footer">
+            <div class="pkg-price"><span>from</span> ₹1,45,000 <small>/person</small></div>
+            <a href="packages.html" class="btn btn-outline"><span>Book Now</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="pkg-card fade-up">
+        <div class="pkg-img" style="background-image:url('https://images.unsplash.com/photo-1484910292437-025e5d13ce87?w=600&q=80')">
+        </div>
+        <div class="pkg-body">
+          <p class="pkg-region">Africa · 8 Days</p>
+          <h3>Kenya Wildlife Safari</h3>
+          <p>Big Five game drives, Masai Mara, and luxury tented camps under the stars.</p>
+          <div class="pkg-footer">
+            <div class="pkg-price"><span>from</span> ₹1,20,000 <small>/person</small></div>
+            <a href="packages.html" class="btn btn-outline"><span>Book Now</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Testimonials ── -->
+<section class="testimonials section-gap fade-up">
+  <div class="container">
+    <div class="section-header fade-up" style="text-align:center">
+      <p class="section-label">What Travellers Say</p>
+      <h2 class="section-title">Stories from Our <em>Community</em></h2>
+    </div>
+    <div class="testi-carousel">
+      <div class="testi-track" id="testi-track">
+        <div class="testi-card">
+          <p class="testi-stars">★★★★★</p>
+          <blockquote>"Wanderlust turned our honeymoon into the most magical two weeks of our lives. Every single detail was perfect — the hotels, the guides, even the timing of activities. We're already planning our next trip with them."</blockquote>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:#C9A96E;color:#fff">P</div>
+            <div>
+              <strong>Priya &amp; Rohan Mehta</strong>
+              <span>Bali Honeymoon Package</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <p class="testi-stars">★★★★★</p>
+          <blockquote>"I've used many travel agencies over the years, but Wanderlust is genuinely on another level. Our Greek island trip was effortlessly planned — we just showed up and enjoyed. Worth every rupee."</blockquote>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:#5A7060;color:#fff">A</div>
+            <div>
+              <strong>Ananya Krishnan</strong>
+              <span>Greek Island Odyssey</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <p class="testi-stars">★★★★★</p>
+          <blockquote>"The Kenya safari was beyond words. Our guide David knew every trail, every animal by name. Watching a lion pride at sunrise from our camp — nothing will ever top that moment. Wanderlust made it happen."</blockquote>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:#B5604A;color:#fff">S</div>
+            <div>
+              <strong>Siddharth Rao</strong>
+              <span>Kenya Wildlife Safari</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-controls">
+        <button class="testi-btn" id="testi-prev">←</button>
+        <button class="testi-btn" id="testi-next">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA Banner ── -->
+<section class="cta-banner" style="background-image:url('https://images.unsplash.com/photo-1682687220208-22d7a2543e88?w=1600&q=80')">
+  <div class="cta-overlay"></div>
+  <div class="cta-content fade-up">
+    <p class="section-label" style="color:var(--gold-lt)">Ready to Explore?</p>
+    <h2>Your Next Adventure<br>Starts <em style="font-family:var(--ff-italic);color:var(--gold)">Here.</em></h2>
+    <p>Talk to a travel expert today and let us craft your perfect trip.</p>
+    <div class="cta-btns">
+      <a href="contact.html" class="btn btn-primary"><span>Get a Free Quote</span></a>
+      <a href="packages.html" class="btn btn-light"><span>Browse Packages</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-main">WANDERLUST</div>
+        <div class="logo-sub">Travel &amp; Experiences</div>
+        <p>We believe travel is the best investment. For over 15 years, we've been crafting journeys that leave lasting impressions.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">in</a>
+          <a href="#" aria-label="Twitter">tw</a>
+          <a href="#" aria-label="YouTube">yt</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Travel Types</h4>
+        <ul>
+          <li><a href="packages.html">Honeymoon Trips</a></li>
+          <li><a href="packages.html">Family Holidays</a></li>
+          <li><a href="packages.html">Adventure Tours</a></li>
+          <li><a href="packages.html">Cultural Escapes</a></li>
+          <li><a href="packages.html">Group Travel</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <div class="contact-item"><span>📍</span> 42, Marine Drive, Mumbai 400001</div>
+        <div class="contact-item"><span>📞</span> +91 98765 43210</div>
+        <div class="contact-item"><span>✉</span> hello@wanderlust.in</div>
+        <div class="contact-item"><span>⏰</span> Mon–Sat, 9am – 7pm</div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Wanderlust Travel &amp; Experiences. All rights reserved.</p>
+      <div style="display:flex;gap:24px">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

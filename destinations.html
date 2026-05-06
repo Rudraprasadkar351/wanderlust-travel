@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Destinations — Wanderlust Travel</title>
+  <meta name="description" content="Explore 60+ handpicked destinations across Asia, Europe, Africa, and beyond. Find your perfect getaway."/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/destinations.css"/>
+</head>
+<body>
+
+<!-- ── Navigation ── -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-main">WANDERLUST</span>
+      <span class="logo-sub">Travel &amp; Experiences</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="destinations.html" class="active">Destinations</a></li>
+      <li><a href="packages.html">Packages</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Book Now</a>
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ── Mobile Menu ── -->
+<div class="mobile-menu">
+  <span class="mobile-close">&times;</span>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="destinations.html">Destinations</a>
+  <a href="packages.html">Packages</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- ── Page Hero ── -->
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1600&q=80')">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="section-label">60+ Destinations</p>
+    <h1>Explore the World,<br><em style="font-style:italic;color:var(--gold)">One Journey</em> at a Time.</h1>
+  </div>
+</section>
+
+<!-- ── Filter Bar ── -->
+<section class="filter-section fade-up">
+  <div class="container">
+    <div class="filter-bar">
+      <div class="filter-group">
+        <label>Filter by Region</label>
+        <select id="region-filter">
+          <option value="all">All Regions</option>
+          <option value="asia">Asia</option>
+          <option value="europe">Europe</option>
+          <option value="africa">Africa</option>
+          <option value="americas">Americas</option>
+          <option value="oceania">Oceania</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label>Search Destination</label>
+        <input type="text" id="search-input" placeholder="Type a city or country..."/>
+      </div>
+      <button class="btn btn-outline" id="reset-btn"><span>Reset Filters</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ── Destinations Grid ── -->
+<section class="destinations-section section-gap">
+  <div class="container">
+    <div id="dest-grid" class="dest-grid-main">
+      
+      <!-- Asia -->
+      <div class="dest-card-main fade-up" data-region="asia">
+        <div class="dest-img-main" style="background-image:url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=700&q=80')"></div>
+        <div class="dest-overlay"></div>
+        <div class="dest-info-main">
+          <p class="dest-region-main">Southeast Asia</p>
+          <h3>Bali, Indonesia</h3>
+          <p class="dest-desc-main">Temples, rice terraces, volcanic peaks, and beaches. A spiritual haven meets tropical paradise.</p>
+          <div class="dest-tags">
+            <span>Culture</span>
+            <span>Beach</span>
+            <span>Wellness</span>
+          </div>
+          <a href="contact.html" class="dest-link-main">Plan Trip <span>→</span></a>
+        </div>
+      </div>
+
+      <div class="dest-card-main fade-up" data-region="asia">
+        <div class="dest-img-main" style="background-image:url('https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=700&q=80')"></div>
+        <div class="dest-overlay"></div>
+        <div class="dest-info-main">
+          <p class="dest-region-main">East Asia</p>
+          <h3>Kyoto, Japan</h3>
+          <p class="dest-desc-main">Zen gardens, ancient temples, cherry blossoms, and kaiseki cuisine in Japan's cultural heart.</p>
+          <div class="dest-tags">
+            <span>Culture</span>
+            <span>History</span>
+            <span>Nature</span>
+          </div>
+          <a href="contact.html" class="dest-link-main">Plan Trip <span>→</span></a>
+        </div>
+      </div>
+
+      <div class="dest-card-main fade-up" data-region="asia">
+        <div class="dest-img-main" style="background-image:url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=700&q=80')"></div>
+        <div class="dest-info-main">
+          <p class="dest-region-main">South Asia</p>
+          <h3>Leh-Ladakh, India</h3>
+          <p class="dest-desc-main">High-altitude deserts, Buddhist monasteries, and breathtaking mountain passes in the Himalayas.</p>
+          <div class="dest-tags">
+            <span>Adventure</span>
+            <span>Mountains</span>
+          </div>
+          <a href="contact.html" class="dest-link-main">Plan Trip →</a>
+        </div>
+      </div>
+
+      <div class="dest-card-main fade-up" data-region="asia">
+        <div class="dest-img-main" style="background-image:url('https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=700&q=80')"></div>
+        <div class="dest-info-main">
+          <p class="dest-region-main">Southeast Asia</p>
+          <h3>Ha Long Bay, Vietnam</h3>
+          <p class="dest-desc-main">Emerald waters dotted with limestone islands. Cruise through one of nature's masterpieces.</p>
+          <div class="dest-tags">
+            <span>Nature</span>
+            <span>Cruise</span>
+          </div>
+          <a href="contact.html" class="dest-link-main">Plan Trip →</a>
+        </div>
+      </div>
+
+      <!-- Europe -->
+      <div class="dest-card-main fade-up" data-region="europe">
+        <div class="dest-img-main" style="background-image:url('https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=700&q=80')"></div>
+        <div class="dest-info-main">
+          <p class="dest-region-main">Southern Europe</p>
+          <h3>Santorini, Greece</h3>
+          <p class="dest-desc-main">Whitewashed villages clinging to cliffs, iconic blue domes, and legendary sunsets over the Aegean.</p>
+          <div class="dest-tags">
+            <span>Romance</span>
+            <span>Beach</span>
+            <span>Culture</span>
+          </div>
+          <a href="contact.html" class="dest-link-main">Plan Trip →</a>
+        </div>
+      </div>
+
+      <div class="dest-card-main fade-up" data-region="europe">
+        <div class="dest-img-main" style="background-image:url('https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=700&q=80')"></div>
+        <div class="dest-info-main">
+          <p class="dest-region-main">Central Europe</p>
+          <h3>Swiss Alps</h3>
+          <p class="dest-desc-main">Majestic peaks, alpine meadows, charming chalets. Ski, hike, or simply breathe in the mountain air.</p>
+          <div class="dest-tags">
+            <span>Mountains</span>
+            <span>Adventure</span>
+          </div>
+          <a href="contact.html" class="dest-link-main">Plan Trip →</a>
+        </div>
+      </div>
+
+      <div class="dest-card-main fade-up" data-region="europe">
+        <div class="dest-img-main" style="background-image:url('https://images.unsplash.com/photo-1520986606214-8b456906c813?w=700&q=80')"></div>
+        <div class="dest-info-main">
+          <p class="dest-region-main">Western Europe</p>
+          <h3>Paris, France</h3>
+          <p class="dest-desc-main">The City of Light. Art, architecture, cuisine, and romance in every cobblestone corner.</p>
+          <div class="dest-tags">
+            <span>Culture</span>
+            <span>Romance</span>
+            <span>Food</span>
+          </div>
+          <a href="contact.html" class="dest-link-main">Plan Trip →</a>
+        </div>
+      </div>
+
+      <div class="dest-card-main fade-up" data-region="europe">
+        <div class="dest-img-main" style="background-image:url('https://images.unsplash.com/photo-1583422409516-2895a77efded?w=700&q=80')"></div>
+        <div class="dest-info-main">
+          <p class="dest-region-main">Southern Europe</p>
+          <h3>Amalfi Coast, Italy</h3>
+          <p class="dest-desc-main">Dramatic cliffs, pastel-colored villages, fresh pasta, and lemon groves overlooking the Mediterranean.</p>
+          <div class="dest-tags">
+            <span>Beach</span>
+            <span>Food</span>
+            <span>Romance</span>
+          </div>
+          <a href="contact.html" class="dest-link-main">Plan Trip →</a>
+        </div>
+      </div>
+
+      <!-- Africa -->
+      <div class="dest-card-main fade-up" data-region="africa">
+        <div class="dest-img-main" style="background-image:url('https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=700&q=80')"></div>
+        <div class="dest-info-main">
+          <p class="dest-region-main">East Africa</p>
+          <h3>Masai Mara, Kenya</h3>
+          <p class="dest-desc-main">Witness the Great Migration, spot the Big Five, and sleep under a sky full of stars in luxury tented camps.</p>
+          <div class="dest-tags">
+            <span>Safari</span>
+            <span>Wildlife</span>
+            <span>Adventure</span>
+          </div>
+          <a href="contact.html" class="dest-link-main">Plan Trip →</a>
+        </div>
+      </div>
+
+      <div class="dest-card-main fade-up" data-region="africa">
+        <div class="dest-img-main" style="background-image:url('https://images.unsplash.com/photo-1523805009345-7448845a9e53?w=700&q=80')"></div>
+        <div class="dest-info-main">
+          <p class="dest-region-main">Southern Africa</p>
+          <h3>Cape Town, South Africa</h3>
+          <p class="dest-desc-main">Table Mountain, pristine beaches, world-class wine regions, and vibrant culture meet in Africa's Mother City.</p>
+          <div class="dest-tags">
+            <span>City</span>
+            <span>Nature</span>
+            <span>Wine</span>
+          </div>
+          <a href="contact.html" class="dest-link-main">Plan Trip →</a>
+        </div>
+      </div>
+
+      <div class="dest-card-main fade-up" data-region="africa">
+        <div class="dest-img-main" style="background-image:url('https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=700&q=80')"></div>
+        <div class="dest-info-main">
+          <p class="dest-region-main">North Africa</p>
+          <h3>Marrakech, Morocco</h3>
+          <p class="dest-desc-main">Bustling souks, intricate palaces, aromatic tagines, and the call to prayer echoing through ancient medinas.</p>
+          <div class="dest-tags">
+            <span>Culture</span>
+            <span>History</span>
+            <span>Food</span>
+          </div>
+          <a href="contact.html" class="dest-link-main">Plan Trip →</a>
+        </div>
+      </div>
+
+      <!-- Americas -->
+      <div class="dest-card-main fade-up" data-region="americas">
+        <div class="dest-img-main" style="background-image:url('https://images.unsplash.com/photo-1587595431973-160d0d94add1?w=700&q=80')"></div>
+        <div class="dest-info-main">
+          <p class="dest-region-main">South America</p>
+          <h3>Machu Picchu, Peru</h3>
+          <p class="dest-desc-main">Hike the Inca Trail to the Lost City in the Clouds. One of the world's most iconic archaeological wonders.</p>
+          <div class="dest-tags">
+            <span>History</span>
+            <span>Adventure</span>
+            <span>Mountains</span>
+          </div>
+          <a href="contact.html" class="dest-link-main">Plan Trip →</a>
+        </div>
+      </div>
+
+      <div class="dest-card-main fade-up" data-region="americas">
+        <div class="dest-img-main" style="background-image:url('https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=700&q=80')"></div>
+        <div class="dest-info-main">
+          <p class="dest-region-main">North America</p>
+          <h3>Banff, Canada</h3>
+          <p class="dest-desc-main">Turquoise glacial lakes, towering peaks, and pristine wilderness in the Canadian Rockies.</p>
+          <div class="dest-tags">
+            <span>Nature</span>
+            <span>Adventure</span>
+            <span>Mountains</span>
+          </div>
+          <a href="contact.html" class="dest-link-main">Plan Trip →</a>
+        </div>
+      </div>
+
+      <!-- Oceania -->
+      <div class="dest-card-main fade-up" data-region="oceania">
+        <div class="dest-img-main" style="background-image:url('https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=700&q=80')"></div>
+        <div class="dest-info-main">
+          <p class="dest-region-main">Australia</p>
+          <h3>Great Barrier Reef</h3>
+          <p class="dest-desc-main">Dive into the world's largest coral reef system. Unmatched marine biodiversity and underwater beauty.</p>
+          <div class="dest-tags">
+            <span>Beach</span>
+            <span>Adventure</span>
+            <span>Wildlife</span>
+          </div>
+          <a href="contact.html" class="dest-link-main">Plan Trip →</a>
+        </div>
+      </div>
+
+      <div class="dest-card-main fade-up" data-region="oceania">
+        <div class="dest-img-main" style="background-image:url('https://images.unsplash.com/photo-1469521669194-babb92d5f9f?w=700&q=80')"></div>
+        <div class="dest-info-main">
+          <p class="dest-region-main">New Zealand</p>
+          <h3>Queenstown</h3>
+          <p class="dest-desc-main">Adventure capital of the world. Bungee jumping, skiing, hiking — all surrounded by jaw-dropping scenery.</p>
+          <div class="dest-tags">
+            <span>Adventure</span>
+            <span>Nature</span>
+            <span>Mountains</span>
+          </div>
+          <a href="contact.html" class="dest-link-main">Plan Trip →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA ── -->
+<section class="cta-banner" style="background-image:url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1600&q=80')">
+  <div class="cta-overlay"></div>
+  <div class="cta-content fade-up">
+    <p class="section-label" style="color:var(--gold-lt)">Can't Decide?</p>
+    <h2>We'll Help You Find<br>Your Perfect <em style="font-family:var(--ff-italic);color:var(--gold)">Destination.</em></h2>
+    <p>Tell us what you're looking for, and we'll design the perfect itinerary.</p>
+    <div class="cta-btns">
+      <a href="contact.html" class="btn btn-primary"><span>Talk to an Expert</span></a>
+      <a href="packages.html" class="btn btn-light"><span>Browse Packages</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-main">WANDERLUST</div>
+        <div class="logo-sub">Travel &amp; Experiences</div>
+        <p>We believe travel is the best investment. For over 15 years, we've been crafting journeys that leave lasting impressions.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">in</a>
+          <a href="#" aria-label="Twitter">tw</a>
+          <a href="#" aria-label="YouTube">yt</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Travel Types</h4>
+        <ul>
+          <li><a href="packages.html">Honeymoon Trips</a></li>
+          <li><a href="packages.html">Family Holidays</a></li>
+          <li><a href="packages.html">Adventure Tours</a></li>
+          <li><a href="packages.html">Cultural Escapes</a></li>
+          <li><a href="packages.html">Group Travel</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <div class="contact-item"><span>📍</span> 42, Marine Drive, Mumbai 400001</div>
+        <div class="contact-item"><span>📞</span> +91 98765 43210</div>
+        <div class="contact-item"><span>✉</span> hello@wanderlust.in</div>
+        <div class="contact-item"><span>⏰</span> Mon–Sat, 9am – 7pm</div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Wanderlust Travel &amp; Experiences. All rights reserved.</p>
+      <div style="display:flex;gap:24px">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/destinations.js"></script>
+</body>
+</html>

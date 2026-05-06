@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Travel Packages — Wanderlust Travel</title>
+  <meta name="description" content="Browse our curated travel packages — from romantic honeymoons to adventurous safaris. All-inclusive pricing."/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/packages.css"/>
+</head>
+<body>
+
+<!-- ── Navigation ── -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-main">WANDERLUST</span>
+      <span class="logo-sub">Travel &amp; Experiences</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="packages.html" class="active">Packages</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Book Now</a>
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ── Mobile Menu ── -->
+<div class="mobile-menu">
+  <span class="mobile-close">&times;</span>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="destinations.html">Destinations</a>
+  <a href="packages.html">Packages</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- ── Page Hero ── -->
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1600&q=80')">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="section-label">All-Inclusive Packages</p>
+    <h1>Adventures Designed<br>For <em style="font-style:italic;color:var(--gold)">Every Traveller.</em></h1>
+  </div>
+</section>
+
+<!-- ── Filter Bar ── -->
+<section class="filter-section fade-up">
+  <div class="container">
+    <div class="filter-bar">
+      <div class="filter-group">
+        <label>Filter by Type</label>
+        <select id="type-filter">
+          <option value="all">All Packages</option>
+          <option value="honeymoon">Honeymoon</option>
+          <option value="adventure">Adventure</option>
+          <option value="cultural">Cultural</option>
+          <option value="family">Family</option>
+          <option value="luxury">Luxury</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label>Budget Range</label>
+        <select id="budget-filter">
+          <option value="all">All Budgets</option>
+          <option value="budget">Under ₹1,00,000</option>
+          <option value="mid">₹1,00,000 - ₹1,50,000</option>
+          <option value="premium">Above ₹1,50,000</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label>Duration</label>
+        <select id="duration-filter">
+          <option value="all">Any Duration</option>
+          <option value="short">1-5 Days</option>
+          <option value="medium">6-10 Days</option>
+          <option value="long">11+ Days</option>
+        </select>
+      </div>
+      <button class="btn btn-outline" id="reset-pkg-btn"><span>Reset</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ── Packages Grid ── -->
+<section class="packages-section section-gap">
+  <div class="container">
+    <div id="pkg-grid" class="pkg-grid-main">
+      
+      <!-- Package 1 -->
+      <div class="pkg-card-full fade-up" data-type="honeymoon" data-budget="budget" data-duration="medium">
+        <div class="pkg-img-full" style="background-image:url('https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=700&q=80')">
+          <span class="pkg-badge-full">Best Value</span>
+        </div>
+        <div class="pkg-body-full">
+          <div class="pkg-header">
+            <div>
+              <p class="pkg-meta">Southeast Asia • 10 Days • Honeymoon</p>
+              <h3>Bali Serenity Escape</h3>
+            </div>
+            <div class="pkg-price-full">
+              <span class="price-label">from</span>
+              <span class="price-amount">₹85,000</span>
+              <span class="price-per">/person</span>
+            </div>
+          </div>
+          <p class="pkg-description">Romantic villa stays in Ubud and Seminyak, rice terrace walks, volcano sunrise hikes, traditional spa treatments, and sunset dinners on the beach.</p>
+          <div class="pkg-features">
+            <div class="feature"><span>✓</span> 4-star accommodation</div>
+            <div class="feature"><span>✓</span> Daily breakfast</div>
+            <div class="feature"><span>✓</span> Airport transfers</div>
+            <div class="feature"><span>✓</span> 3 guided tours</div>
+            <div class="feature"><span>✓</span> Travel insurance</div>
+          </div>
+          <div class="pkg-actions">
+            <a href="contact.html" class="btn btn-primary"><span>Book Now</span></a>
+            <a href="contact.html" class="btn btn-outline"><span>Enquire</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Package 2 -->
+      <div class="pkg-card-full fade-up" data-type="luxury" data-budget="premium" data-duration="medium">
+        <div class="pkg-img-full" style="background-image:url('https://images.unsplash.com/photo-1491555103944-7c647fd857e6?w=700&q=80')">
+          <span class="pkg-badge-full badge-gold">Premium</span>
+        </div>
+        <div class="pkg-body-full">
+          <div class="pkg-header">
+            <div>
+              <p class="pkg-meta">Europe • 12 Days • Luxury</p>
+              <h3>Greek Island Odyssey</h3>
+            </div>
+            <div class="pkg-price-full">
+              <span class="price-label">from</span>
+              <span class="price-amount">₹1,45,000</span>
+              <span class="price-per">/person</span>
+            </div>
+          </div>
+          <p class="pkg-description">Explore Athens' ancient wonders, party in Mykonos, and watch legendary Santorini sunsets. 5-star hotels, private yacht experiences, and gourmet dining included.</p>
+          <div class="pkg-features">
+            <div class="feature"><span>✓</span> 5-star luxury hotels</div>
+            <div class="feature"><span>✓</span> All meals included</div>
+            <div class="feature"><span>✓</span> Private yacht cruise</div>
+            <div class="feature"><span>✓</span> Expert local guides</div>
+            <div class="feature"><span>✓</span> Comprehensive insurance</div>
+          </div>
+          <div class="pkg-actions">
+            <a href="contact.html" class="btn btn-primary"><span>Book Now</span></a>
+            <a href="contact.html" class="btn btn-outline"><span>Enquire</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Package 3 -->
+      <div class="pkg-card-full fade-up" data-type="adventure" data-budget="mid" data-duration="medium">
+        <div class="pkg-img-full" style="background-image:url('https://images.unsplash.com/photo-1484910292437-025e5d13ce87?w=700&q=80')">
+        </div>
+        <div class="pkg-body-full">
+          <div class="pkg-header">
+            <div>
+              <p class="pkg-meta">Africa • 8 Days • Adventure</p>
+              <h3>Kenya Wildlife Safari</h3>
+            </div>
+            <div class="pkg-price-full">
+              <span class="price-label">from</span>
+              <span class="price-amount">₹1,20,000</span>
+              <span class="price-per">/person</span>
+            </div>
+          </div>
+          <p class="pkg-description">Big Five game drives in Masai Mara, luxury tented camps, hot air balloon safaris, cultural visits to Masai villages, and starlit dinners in the savannah.</p>
+          <div class="pkg-features">
+            <div class="feature"><span>✓</span> Luxury tented camps</div>
+            <div class="feature"><span>✓</span> All meals & drinks</div>
+            <div class="feature"><span>✓</span> Daily game drives</div>
+            <div class="feature"><span>✓</span> Hot air balloon ride</div>
+            <div class="feature"><span>✓</span> Wildlife photography tips</div>
+          </div>
+          <div class="pkg-actions">
+            <a href="contact.html" class="btn btn-primary"><span>Book Now</span></a>
+            <a href="contact.html" class="btn btn-outline"><span>Enquire</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Package 4 -->
+      <div class="pkg-card-full fade-up" data-type="cultural" data-budget="mid" data-duration="medium">
+        <div class="pkg-img-full" style="background-image:url('https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=700&q=80')">
+        </div>
+        <div class="pkg-body-full">
+          <div class="pkg-header">
+            <div>
+              <p class="pkg-meta">East Asia • 9 Days • Cultural</p>
+              <h3>Japan Heritage Trail</h3>
+            </div>
+            <div class="pkg-price-full">
+              <span class="price-label">from</span>
+              <span class="price-amount">₹1,35,000</span>
+              <span class="price-per">/person</span>
+            </div>
+          </div>
+          <p class="pkg-description">Zen gardens in Kyoto, Tokyo's electric energy, Mt. Fuji views, traditional ryokan stays, tea ceremonies, sushi masterclasses, and bullet train experiences.</p>
+          <div class="pkg-features">
+            <div class="feature"><span>✓</span> Ryokan & hotel stays</div>
+            <div class="feature"><span>✓</span> JR Pass included</div>
+            <div class="feature"><span>✓</span> Cultural experiences</div>
+            <div class="feature"><span>✓</span> Food tours</div>
+            <div class="feature"><span>✓</span> Expert guides</div>
+          </div>
+          <div class="pkg-actions">
+            <a href="contact.html" class="btn btn-primary"><span>Book Now</span></a>
+            <a href="contact.html" class="btn btn-outline"><span>Enquire</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Package 5 -->
+      <div class="pkg-card-full fade-up" data-type="adventure" data-budget="mid" data-duration="long">
+        <div class="pkg-img-full" style="background-image:url('https://images.unsplash.com/photo-1587595431973-160d0d94add1?w=700&q=80')">
+        </div>
+        <div class="pkg-body-full">
+          <div class="pkg-header">
+            <div>
+              <p class="pkg-meta">South America • 14 Days • Adventure</p>
+              <h3>Peru Inca Discovery</h3>
+            </div>
+            <div class="pkg-price-full">
+              <span class="price-label">from</span>
+              <span class="price-amount">₹1,38,000</span>
+              <span class="price-per">/person</span>
+            </div>
+          </div>
+          <p class="pkg-description">Hike the Inca Trail to Machu Picchu, explore Cusco's colonial architecture, cruise Lake Titicaca, sandboard in Huacachina, and taste Lima's world-class cuisine.</p>
+          <div class="pkg-features">
+            <div class="feature"><span>✓</span> Boutique hotels</div>
+            <div class="feature"><span>✓</span> Inca Trail permits</div>
+            <div class="feature"><span>✓</span> Expert trekking guides</div>
+            <div class="feature"><span>✓</span> All transportation</div>
+            <div class="feature"><span>✓</span> High-altitude support</div>
+          </div>
+          <div class="pkg-actions">
+            <a href="contact.html" class="btn btn-primary"><span>Book Now</span></a>
+            <a href="contact.html" class="btn btn-outline"><span>Enquire</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Package 6 -->
+      <div class="pkg-card-full fade-up" data-type="family" data-budget="mid" data-duration="medium">
+        <div class="pkg-img-full" style="background-image:url('https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=700&q=80')">
+        </div>
+        <div class="pkg-body-full">
+          <div class="pkg-header">
+            <div>
+              <p class="pkg-meta">Europe • 10 Days • Family</p>
+              <h3>Swiss Alps Family Adventure</h3>
+            </div>
+            <div class="pkg-price-full">
+              <span class="price-label">from</span>
+              <span class="price-amount">₹1,25,000</span>
+              <span class="price-per">/person</span>
+            </div>
+          </div>
+          <p class="pkg-description">Scenic train rides, Jungfraujoch summit, chocolate factory tours, cable car adventures, alpine hikes, and lakeside picnics perfect for the whole family.</p>
+          <div class="pkg-features">
+            <div class="feature"><span>✓</span> Family-friendly hotels</div>
+            <div class="feature"><span>✓</span> Swiss Travel Pass</div>
+            <div class="feature"><span>✓</span> Kid-approved activities</div>
+            <div class="feature"><span>✓</span> Flexible itinerary</div>
+            <div class="feature"><span>✓</span> Travel assistance</div>
+          </div>
+          <div class="pkg-actions">
+            <a href="contact.html" class="btn btn-primary"><span>Book Now</span></a>
+            <a href="contact.html" class="btn btn-outline"><span>Enquire</span></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA ── -->
+<section class="cta-banner" style="background-image:url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1600&q=80')">
+  <div class="cta-overlay"></div>
+  <div class="cta-content fade-up">
+    <p class="section-label" style="color:var(--gold-lt)">Need Something Custom?</p>
+    <h2>We Build Trips<br>Tailored to <em style="font-family:var(--ff-italic);color:var(--gold)">You.</em></h2>
+    <p>Tell us your dream destination, and we'll create a personalized itinerary from scratch.</p>
+    <div class="cta-btns">
+      <a href="contact.html" class="btn btn-primary"><span>Request Custom Trip</span></a>
+      <a href="contact.html" class="btn btn-light"><span>Talk to an Expert</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-main">WANDERLUST</div>
+        <div class="logo-sub">Travel &amp; Experiences</div>
+        <p>We believe travel is the best investment. For over 15 years, we've been crafting journeys that leave lasting impressions.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">in</a>
+          <a href="#" aria-label="Twitter">tw</a>
+          <a href="#" aria-label="YouTube">yt</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Travel Types</h4>
+        <ul>
+          <li><a href="packages.html">Honeymoon Trips</a></li>
+          <li><a href="packages.html">Family Holidays</a></li>
+          <li><a href="packages.html">Adventure Tours</a></li>
+          <li><a href="packages.html">Cultural Escapes</a></li>
+          <li><a href="packages.html">Group Travel</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <div class="contact-item"><span>📍</span> 42, Marine Drive, Mumbai 400001</div>
+        <div class="contact-item"><span>📞</span> +91 98765 43210</div>
+        <div class="contact-item"><span>✉</span> hello@wanderlust.in</div>
+        <div class="contact-item"><span>⏰</span> Mon–Sat, 9am – 7pm</div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Wanderlust Travel &amp; Experiences. All rights reserved.</p>
+      <div style="display:flex;gap:24px">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/packages.js"></script>
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us — Wanderlust Travel</title>
+  <meta name="description" content="Get in touch with our travel experts. Plan your next adventure with Wanderlust Travel."/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/contact.css"/>
+</head>
+<body>
+
+<!-- ── Navigation ── -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-main">WANDERLUST</span>
+      <span class="logo-sub">Travel &amp; Experiences</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="packages.html">Packages</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Book Now</a>
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ── Mobile Menu ── -->
+<div class="mobile-menu">
+  <span class="mobile-close">&times;</span>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="destinations.html">Destinations</a>
+  <a href="packages.html">Packages</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<!-- ── Page Hero ── -->
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1552664730-d307ca884978?w=1600&q=80')">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="section-label">Get in Touch</p>
+    <h1>Let's Plan Your<br>Next <em style="font-style:italic;color:var(--gold)">Adventure.</em></h1>
+  </div>
+</section>
+
+<!-- ── Contact Section ── -->
+<section class="contact-section section-gap">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-form-wrapper fade-up">
+        <div class="contact-form-header">
+          <p class="section-label">Contact Form</p>
+          <h2 class="section-title">Tell Us About<br>Your <em>Dream Trip</em></h2>
+        </div>
+        <form id="contact-form" class="contact-form">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" required/>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required/>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone"/>
+          </div>
+          <div class="form-group">
+            <label for="destination">Interested Destination *</label>
+            <select id="destination" name="destination" required>
+              <option value="">Select a destination...</option>
+              <option>Bali, Indonesia</option>
+              <option>Santorini, Greece</option>
+              <option>Kyoto, Japan</option>
+              <option>Safari, Kenya</option>
+              <option>Swiss Alps</option>
+              <option>Machu Picchu, Peru</option>
+              <option>Paris, France</option>
+              <option>Other (please specify)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="travel-date">Preferred Travel Date</label>
+            <input type="date" id="travel-date" name="travel-date"/>
+          </div>
+          <div class="form-group">
+            <label for="duration">Trip Duration *</label>
+            <select id="duration" name="duration" required>
+              <option value="">Select duration...</option>
+              <option>1-3 Days</option>
+              <option>4-7 Days</option>
+              <option>8-14 Days</option>
+              <option>15-21 Days</option>
+              <option>22+ Days</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="budget">Budget Range (₹) *</label>
+            <select id="budget" name="budget" required>
+              <option value="">Select budget...</option>
+              <option>Under ₹50,000</option>
+              <option>₹50,000 - ₹1,00,000</option>
+              <option>₹1,00,000 - ₹1,50,000</option>
+              <option>₹1,50,000 - ₹2,00,000</option>
+              <option>Above ₹2,00,000</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="travelers">Number of Travellers *</label>
+            <input type="number" id="travelers" name="travelers" min="1" required/>
+          </div>
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your travel style, preferences, and what makes your ideal trip..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary form-submit"><span>Send Inquiry</span></button>
+          <p class="form-note">We'll get back to you within 24 hours with personalized recommendations.</p>
+        </form>
+      </div>
+
+      <div class="contact-info-wrapper fade-up">
+        <div class="contact-info-header">
+          <p class="section-label">How to Reach Us</p>
+          <h2 class="section-title">We're Here<br>to <em>Help</em></h2>
+        </div>
+        
+        <div class="info-card">
+          <h3>📍 Office Address</h3>
+          <p>42, Marine Drive<br>Mumbai 400001<br>India</p>
+        </div>
+
+        <div class="info-card">
+          <h3>📞 Phone</h3>
+          <p><a href="tel:+919876543210">+91 98765 43210</a><br>(9am - 7pm IST, Mon-Sat)</p>
+        </div>
+
+        <div class="info-card">
+          <h3>✉ Email</h3>
+          <p><a href="mailto:hello@wanderlust.in">hello@wanderlust.in</a><br>Response within 24 hours</p>
+        </div>
+
+        <div class="info-card">
+          <h3>💬 Live Chat</h3>
+          <p>Chat with our travel experts in real-time on our website.</p>
+        </div>
+
+        <div class="info-card">
+          <h3>📱 Follow Us</h3>
+          <div class="social-links-contact">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+            <a href="#">YouTube</a>
+          </div>
+        </div>
+
+        <div class="map-container">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.1245637453647!2d72.82476!3d18.9676!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7ce4b0ea91427%3A0x5b02c0c6c8b5d8e!2sWanderlust%20Travel!5e0!3m2!1sen!2sin!4v1234567890" width="100%" height="300" style="border:none;border-radius:4px" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ── -->
+<section class="faq-section section-gap" style="background:var(--mist)">
+  <div class="container">
+    <div class="section-header fade-up" style="text-align:center; display:block">
+      <p class="section-label">Questions?</p>
+      <h2 class="section-title" style="margin-top:12px">Frequently Asked <em>Questions</em></h2>
+    </div>
+    <div class="faq-grid">
+      <div class="faq-item fade-up">
+        <h3>How far in advance should I book?</h3>
+        <p>We recommend booking 2-3 months in advance for best availability. However, we can accommodate last-minute bookings if dates are available.</p>
+      </div>
+      <div class="faq-item fade-up">
+        <h3>What's included in the packages?</h3>
+        <p>Accommodation, meals, transportation, guided tours, and travel insurance are typically included. Each package has specific inclusions listed.</p>
+      </div>
+      <div class="faq-item fade-up">
+        <h3>Can I customize a package?</h3>
+        <p>Absolutely! We specialize in bespoke trips. Our travel experts will work with you to create a custom itinerary matching your preferences and budget.</p>
+      </div>
+      <div class="faq-item fade-up">
+        <h3>What about travel insurance?</h3>
+        <p>Travel insurance is included in most packages. We recommend comprehensive coverage for medical emergencies, cancellations, and baggage loss.</p>
+      </div>
+      <div class="faq-item fade-up">
+        <h3>How do I pay?</h3>
+        <p>We accept credit cards, bank transfers, and installment plans. A deposit of 25% secures your booking; balance is due 30 days before travel.</p>
+      </div>
+      <div class="faq-item fade-up">
+        <h3>What if I need to cancel?</h3>
+        <p>Cancellations 60+ days before departure receive a full refund minus admin fees. Closer to the date, refunds depend on our cancellation policy.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-main">WANDERLUST</div>
+        <div class="logo-sub">Travel &amp; Experiences</div>
+        <p>We believe travel is the best investment. For over 15 years, we've been crafting journeys that leave lasting impressions.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">in</a>
+          <a href="#" aria-label="Twitter">tw</a>
+          <a href="#" aria-label="YouTube">yt</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Travel Types</h4>
+        <ul>
+          <li><a href="packages.html">Honeymoon Trips</a></li>
+          <li><a href="packages.html">Family Holidays</a></li>
+          <li><a href="packages.html">Adventure Tours</a></li>
+          <li><a href="packages.html">Cultural Escapes</a></li>
+          <li><a href="packages.html">Group Travel</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <div class="contact-item"><span>📍</span> 42, Marine Drive, Mumbai 400001</div>
+        <div class="contact-item"><span>📞</span> +91 98765 43210</div>
+        <div class="contact-item"><span>✉</span> hello@wanderlust.in</div>
+        <div class="contact-item"><span>⏰</span> Mon–Sat, 9am – 7pm</div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Wanderlust Travel &amp; Experiences. All rights reserved.</p>
+      <div style="display:flex;gap:24px">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

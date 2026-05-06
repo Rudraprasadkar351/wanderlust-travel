@@ -1,0 +1,203 @@
+/* ========================================
+   DESTINATIONS PAGE STYLES
+   ======================================== */
+
+.section-gap { padding: 100px 0; }
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Filter Bar ── */
+.filter-section {
+  padding: 40px 0;
+  background: #fff;
+  border-bottom: 1px solid var(--mist);
+}
+.filter-bar {
+  display: flex;
+  align-items: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.filter-group {
+  flex: 1;
+  min-width: 200px;
+}
+.filter-group label {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+.filter-group select,
+.filter-group input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1.5px solid var(--mist);
+  background: var(--cream);
+  font-size: 14px;
+  color: var(--ink);
+  transition: var(--transition);
+}
+.filter-group select:focus,
+.filter-group input:focus {
+  outline: none;
+  border-color: var(--gold);
+}
+#reset-btn {
+  padding: 12px 24px;
+  flex-shrink: 0;
+}
+
+/* ── Destinations Grid ── */
+.dest-grid-main {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
+.dest-card-main {
+  position: relative;
+  height: 460px;
+  overflow: hidden;
+  cursor: pointer;
+  background: var(--ink);
+  transition: var(--transition);
+}
+.dest-card-main:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.16);
+}
+.dest-img-main {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.7s ease, opacity 0.5s ease;
+}
+.dest-card-main:hover .dest-img-main {
+  transform: scale(1.08);
+  opacity: 0.7;
+}
+.dest-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(26,22,18,0.95) 0%, rgba(26,22,18,0.4) 60%, transparent 100%);
+  z-index: 1;
+}
+.dest-info-main {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  padding: 32px 28px;
+  z-index: 2;
+}
+.dest-region-main {
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+.dest-info-main h3 {
+  font-family: var(--ff-serif);
+  font-size: 1.8rem;
+  font-weight: 300;
+  color: #fff;
+  margin-bottom: 12px;
+  line-height: 1.2;
+}
+.dest-desc-main {
+  font-size: 13px;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+.dest-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.dest-tags span {
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border: 1px solid rgba(255,255,255,0.25);
+  color: rgba(255,255,255,0.7);
+  background: rgba(255,255,255,0.05);
+}
+.dest-link-main {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 500;
+  transition: gap var(--transition);
+}
+.dest-link-main:hover { gap: 10px; }
+
+/* Hidden state for filtering */
+.dest-card-main.hidden {
+  display: none;
+}
+
+/* ── CTA Banner ── */
+.cta-banner {
+  position: relative;
+  padding: 140px 0;
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+.cta-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(26,22,18,0.72);
+}
+.cta-content {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+}
+.cta-content h2 {
+  font-family: var(--ff-serif);
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  font-weight: 300;
+  margin: 16px 0 20px;
+  line-height: 1.1;
+}
+.cta-content p {
+  font-size: 16px;
+  color: rgba(255,255,255,0.7);
+  margin-bottom: 36px;
+}
+.cta-btns {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .section-gap { padding: 64px 0; }
+  .dest-grid-main { grid-template-columns: 1fr; }
+  .filter-bar { flex-direction: column; align-items: stretch; }
+  .filter-group { min-width: 100%; }
+  #reset-btn { width: 100%; justify-content: center; }
+  .cta-banner { padding: 80px 0; background-attachment: scroll; }
+}
